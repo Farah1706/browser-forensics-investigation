@@ -1,0 +1,95 @@
+visit_id,visited_url,website_title,raw_timestamp,visit_time_utc
+3,http://www.google.com/firefox?client=firefox-a&rls=org.mozilla:en-US:official,Mozilla Firefox Start Page,1224617413468750,2008-10-21 19:30:13
+1,http://en-us.www.mozilla.com/en-US/firefox/3.0.3/firstrun/,Welcome to Firefox,1224617416796875,2008-10-21 19:30:16
+2,http://en-us.start2.mozilla.com/firefox?client=firefox-a&rls=org.mozilla:en-US:official,firefox,1224617416812500,2008-10-21 19:30:16
+5,http://mail.google.com/mail/,Gmail,1224617422234375,2008-10-21 19:30:22
+6,https://www.google.com/accounts/ServiceLogin?service=mail&passive=true&rm=false&continue=http%3A%2F%2Fmail.google.com%2Fmail%2F%3Fui%3Dhtml%26zy%3Dl&bsv=1k96igf4806cy&ltmpl=default&ltmplcache=2,Gmail: Email from Google,1224617422312500,2008-10-21 19:30:22
+8,http://lc1.bay0.hotmail.passport.com/cgi-bin/login,login,1224617425703125,2008-10-21 19:30:25
+9,http://mail.live.com/,mail.live.com,1224617425953125,2008-10-21 19:30:25
+10,http://login.live.com/login.srf?wa=wsignin1.0&rpsnv=10&ct=1224617428&rver=4.5.2130.0&wp=MBI&wreply=http:%2F%2Fmail.live.com%2Fdefault.aspx&id=64855,Sign In,1224617426140625,2008-10-21 19:30:26
+4,http://gmail.com/,gmail.com,1224617426921875,2008-10-21 19:30:26
+7,http://hotmail.com/,hotmail.com,1224617426921875,2008-10-21 19:30:26
+12,https://www.google.com/accounts/NewAccount?service=mail&continue=http%3A%2F%2Fmail.google.com%2Fmail%2Fe-11-10feb7115f2e0c703223952b5659febe-fb3e7ea20a52b659eeb14d14917fe534b3b9f0c0&type=2,Google Accounts,1224617431687500,2008-10-21 19:30:31
+14,http://www.aim.com/,www.aim.com,1224617433656250,2008-10-21 19:30:33
+15,http://dashboard.aim.com/aim,Instant Messenger - AIM - Instant Message Your Online Buddies for Free - AIM,1224617433984375,2008-10-21 19:30:33
+11,http://mail.google.com/mail/signup,signup,1224617435828125,2008-10-21 19:30:35
+13,http://aim.com/,aim.com,1224617435828125,2008-10-21 19:30:35
+19,http://mail.google.com/mail/help/intro.html,Introduction to Gmail,1224617493843750,2008-10-21 19:31:33
+22,http://get.live.com/mail/options,Your e-mail options,1224617496031250,2008-10-21 19:31:36
+17,https://www.google.com/accounts/CreateAccount?service=mail&continue=http%3A%2F%2Fmail.google.com%2Fmail%2Fe-11-10feb7115f2e0c703223952b5659febe-fb3e7ea20a52b659eeb14d14917fe534b3b9f0c0&type=2,Redirecting,1224617496890624,2008-10-21 19:31:36
+18,http://mail.google.com/mail/e-11-10feb7115f2e0c703223952b5659febe-fb3e7ea20a52b659eeb14d14917fe534b3b9f0c0?auth=DQAAAHIAAADyEfOlnWiKyvk2LlQ1n9not63iO0psOqoUBciVuTvwNcwmI9KF31PRgfBiJUMPct1m_p6tRfp3sqsI1a-R6lD4vbyWRnPHMtbnqcQEgzvRPZnI_gPiioVthiWLWnGS01iBqdKTN785OEGS7k0fsVn8-8rgh6Uoos0kvMbC8HoaLQ&gausr=domesxuser2%40gmail.com,e-11-10feb7115f2e0c703223952b5659febe-fb3e7ea20a52b659eeb14d14917fe534b3b9f0c0,1224617496890625,2008-10-21 19:31:36
+21,http://join.msn.com/GBB?wa=wsignin1.0&rpsnv=10&ct=1224617428&rver=4.5.2130.0&wp=MBI&wreply=http:%2F%2Fmail.live.com%2Fdefault.aspx&id=64855&bk=1224617428&cru=http://login.live.com/login.srf%3fwa%3dwsignin1.0%26rpsnv%3d10%26rver%3d4.5.2130.0%26wp%3dMBI%26wreply%3dhttp:%252F%252Fmail.live.com%252Fdefault.aspx%26id%3d64855,GBB,1224617496890625,2008-10-21 19:31:36
+25,https://login.live.com/login.srf?wa=wsignin1.0&rpsnv=10&checkda=1&ct=1224617504&rver=5.5.4177.0&wp=MBI_SSL&wreply=https:%2F%2Fsignup.live.com%2Fsignup.aspx%3Fmkt%3Den-us%26id%3D64855%26ts%3D4631731%26sh%3DHcKT%26ru%3Dhttp%253a%252f%252fmail.live.com%252f%253fnewuser%253dyes%26rx%3Dhttp%253a%252f%252fget.live.com%252fmail%252foptions%26rollrs%3D12%26lic%3D1&lc=1033&id=68692,login.srf,1224617502875000,2008-10-21 19:31:42
+23,http://my.screenname.aol.com/_cqr/login/login.psp?sitedomain=www.aim.com&createSn=1&siteState=OrigUrl%3dhttp%253a%252f%252fwww%252eaim%252ecom%252f&icid=NavBadge_1_1,Screen Name Service,1224617503093750,2008-10-21 19:31:43
+26,https://signup.live.com/signup.aspx?mkt=en-us&id=64855&ts=4631731&sh=HcKT&ru=http%3a%2f%2fmail.live.com%2f%3fnewuser%3dyes&rx=http%3a%2f%2fget.live.com%2fmail%2foptions&rollrs=12&lic=1,Sign up for Windows Live,1224617503781250,2008-10-21 19:31:43
+24,https://signup.live.com/newuser.aspx?mkt=en-us&id=64855&ts=4631731&sh=HcKT&ru=http%3a%2f%2fmail.live.com%2f%3fnewuser%3dyes&rx=http%3a%2f%2fget.live.com%2fmail%2foptions,newuser.aspx,1224617507312500,2008-10-21 19:31:47
+29,http://mail.live.com/?newuser=yes,/?newuser=yes,1224617637531250,2008-10-21 19:33:57
+30,http://bl114w.blu114.mail.live.com/mail/TodayLight.aspx?newuser=yes&n=583549088,TodayLight.aspx,1224617637703125,2008-10-21 19:33:57
+31,http://bl142w.blu142.mail.live.com/mail/TodayLight.aspx?newuser=yes&n=583549088,TodayLight.aspx,1224617638437500,2008-10-21 19:33:58
+32,http://bl115w.blu115.mail.live.com/mail/TodayLight.aspx?newuser=yes&n=583549088,TodayLight.aspx,1224617638953125,2008-10-21 19:33:58
+33,http://by103w.bay103.mail.live.com/mail/TodayLight.aspx?newuser=yes&n=583549088,TodayLight.aspx,1224617639734375,2008-10-21 19:33:59
+34,http://bl126w.blu126.mail.live.com/mail/TodayLight.aspx?newuser=yes&n=583549088,TodayLight.aspx,1224617639984375,2008-10-21 19:33:59
+27,https://login.live.com/ppsecure/post.srf?wa=wsignin1.0&rpsnv=10&ct=1224617637&rver=5.5.4177.0&wp=MBI_SSL&wreply=https:%2F%2Fsignup.live.com%2FRedirect.aspx%3Fmkt%3Den-us%26id%3D64855%26ts%3D4631731%26sh%3DHcKT%26ru%3Dhttp%253a%252f%252fmail.live.com%252f%253fnewuser%253dyes%26rx%3Dhttp%253a%252f%252fget.live.com%252fmail%252foptions%26rollrs%3D12%26lic%3D1%26sutk%3D1224617632913&lc=1033&id=68692&slt=BzVgmuApI6B7DtQ6!oq4*OT*UJwL7Xd*j2Py4F53A9pa8JUAW345JlCBQBKR0CNh9YPF3yo1IFoFGzz1bwoeo8MTu4!e4dnKnpQ788r5r5sey7p6zg$$,Continue,1224617640312500,2008-10-21 19:34:00
+35,http://bl126w.blu126.mail.live.com/mail/NewUserExperience.aspx?newuser=yes&n=583549088,Windows Live Hotmail,1224617641734375,2008-10-21 19:34:01
+36,http://bl126w.blu126.mail.live.com/mail/InboxLight.aspx?n=1352384571,Windows Live Hotmail,1224617642437500,2008-10-21 19:34:02
+28,https://signup.live.com/Redirect.aspx?mkt=en-us&id=64855&ts=4631731&sh=HcKT&ru=http%3a%2f%2fmail.live.com%2f%3fnewuser%3dyes&rx=http%3a%2f%2fget.live.com%2fmail%2foptions&rollrs=12&lic=1&sutk=1224617632913&wa=wsignin1.0,Redirect.aspx,1224617645093750,2008-10-21 19:34:05
+39,http://mail.google.com/mail,mail,1224617651812500,2008-10-21 19:34:11
+40,http://mail.google.com/mail/,Gmail,1224617652234375,2008-10-21 19:34:12
+38,http://mail.google.com/gmail,gmail,1224617655609375,2008-10-21 19:34:15
+45,http://mail.google.com/mail/#inbox,Gmail - Inbox (1) - domesxuser2@gmail.com,1224617655609375,2008-10-21 19:34:15
+46,http://mail.google.com/mail/#compose,Gmail - Compose Mail - domesxuser2@gmail.com,1224617659453125,2008-10-21 19:34:19
+47,http://mail.google.com/mail/#inbox,Gmail - Inbox (1) - domesxuser2@gmail.com,1224617671750000,2008-10-21 19:34:31
+48,http://bl126w.blu126.mail.live.com/mail/EditMessageLight.aspx?n=1263052022,Windows Live Hotmail,1224617676890625,2008-10-21 19:34:36
+49,http://bl126w.blu126.mail.live.com/mail/SendMessageLight.aspx?_ec=1&n=1705368519,SendMessageLight.aspx,1224617694296874,2008-10-21 19:34:54
+56,http://mail.google.com/mail/#compose,Gmail - Compose Mail - domesxuser2@gmail.com,1224617785812500,2008-10-21 19:36:25
+57,http://mail.google.com/mail/?ui=2&ik=66104f9b07&view=invite&ivit=1&ivem=domexuser1%40gmail.com,Chat Invitations,1224617790750000,2008-10-21 19:36:30
+59,http://www.google.com/firefox?client=firefox-a&rls=org.mozilla:en-US:official,Mozilla Firefox Start Page,1225337577150250,2008-10-30 03:32:57
+58,http://en-us.start2.mozilla.com/firefox?client=firefox-a&rls=org.mozilla:en-US:official,firefox,1225337580572125,2008-10-30 03:33:00
+61,http://lc1.bay0.hotmail.passport.com/cgi-bin/login,login,1225337583884625,2008-10-30 03:33:03
+62,http://mail.live.com/,mail.live.com,1225337583962750,2008-10-30 03:33:03
+63,http://login.live.com/login.srf?wa=wsignin1.0&rpsnv=10&ct=1225337583&rver=4.5.2130.0&wp=MBI&wreply=http:%2F%2Fmail.live.com%2Fdefault.aspx&id=64855,Sign In,1225337584056500,2008-10-30 03:33:04
+60,http://hotmail.com/,hotmail.com,1225337587728375,2008-10-30 03:33:07
+66,http://bl126w.blu126.mail.live.com/mail/TodayLight.aspx?wa=wsignin1.0&n=45074847,Windows Live Hotmail,1225337591197125,2008-10-30 03:33:11
+64,https://login.live.com/ppsecure/post.srf?wa=wsignin1.0&rpsnv=10&ct=1225337583&rver=4.5.2130.0&wp=MBI&wreply=http:%2F%2Fmail.live.com%2Fdefault.aspx&id=64855&bk=1225337584,post.srf,1225337595072124,2008-10-30 03:33:15
+65,http://mail.live.com/default.aspx?wa=wsignin1.0,default.aspx,1225337595072125,2008-10-30 03:33:15
+67,http://view.atdmt.com/APM/iview/msnnkdrv0010001355apm/direct;wi.728;hi.90/01?click=,728x90_US_Soldier,1225337595072125,2008-10-30 03:33:15
+68,http://ad.doubleclick.net/adi/N3285.msn/B2343920.160;sz=300x250;ord=1094339529?,LowerMyBills.com - More for you. Less for them.,1225337595072125,2008-10-30 03:33:15
+71,https://login.live.com/login.srf?wa=wsignin1.0&rpsnv=10&ct=1225337597&rver=4.5.2130.0&wp=SAPI&wreply=https:%2F%2Faccount.live.com%2Fmanagelinks.aspx%3Fmkt%3Den-us&lc=1033&id=38936,Continue,1225337597572125,2008-10-30 03:33:17
+70,https://account.live.com/managelinks.aspx?mkt=en-us,Windows Live Account - Manage Linked IDs,1225337598228375,2008-10-30 03:33:18
+69,https://account.live.com/managelinks.aspx?mkt=en-us&wa=wsignin1.0,managelinks.aspx,1225337600947125,2008-10-30 03:33:20
+72,https://account.live.com/managelinks.aspx?mkt=en-us,Windows Live Account - Manage Linked IDs,1225337600947125,2008-10-30 03:33:20
+75,https://account.live.com/addlink.aspx?mkt=en-us,Windows Live Account - Link an ID,1225337605400250,2008-10-30 03:33:25
+73,https://account.live.com/images/blank.htm?1225337603524,blank.htm,1225337608884625,2008-10-30 03:33:28
+74,http://g.live.com/1mbamen-us/addlink,addlink,1225337608884625,2008-10-30 03:33:28
+76,https://account.live.com/images/blank.htm?1225337619626,blank.htm,1225337622806500,2008-10-30 03:33:42
+79,https://account.live.com/ManageLinks.aspx?mkt=en-us&noteid=Note.Linked&notelevel=1&notesec=0&username=domexuser2@hotmail.com,ManageLinks.aspx,1225337628728375,2008-10-30 03:33:48
+80,https://account.live.com/ManageLinks.aspx?mkt=en%2Dus&noteid=Note%2ELinked&notelevel=1&notesec=0,Windows Live Account - Manage Linked IDs,1225337628931500,2008-10-30 03:33:48
+77,https://login.live.com/login.srf?wa=wsignin1.0&rpsnv=10&ct=1225337606&rver=4.5.2130.0&wp=SAPI_FORCE_REFRESH&wreply=https%3A//account.live.com/ManageLinks.aspx%3Fmkt%3Den-us%26noteid%3DNote.Linked%26notelevel%3D1%26notesec%3D0%26username%3Ddomexuser2@hotmail.com&lc=1033&cid=bd63a1b40529e6f5&id=38936,Continue,1225337631540875,2008-10-30 03:33:51
+78,https://account.live.com/ManageLinks.aspx?mkt=en-us&noteid=Note.Linked&notelevel=1&notesec=0&username=domexuser2@hotmail.com&wa=wsignin1.0,ManageLinks.aspx,1225337631540875,2008-10-30 03:33:51
+81,https://account.live.com/images/blank.htm?1225337631107,blank.htm,1225337631540875,2008-10-30 03:33:51
+84,https://account.live.com/ManageLinks.aspx?mkt=en%2Dus&noteid=Note%2ELinked&notelevel=1&notesec=0,Windows Live Account - Manage Linked IDs,1225337639447125,2008-10-30 03:33:59
+87,http://mail.live.com/?rru=inbox,/?rru=inbox,1225337641947125,2008-10-30 03:34:01
+82,https://login.live.com/login.srf?wa=wsignin1.0&rpsnv=10&ct=1225337629&rver=4.5.2130.0&wp=SAPI&wreply=https:%2F%2Faccount.live.com%2FManageLinks.aspx%3Fmkt%3Den%252Dus%26noteid%3DNote%252ELinked%26notelevel%3D1%26notesec%3D0&lc=1033&id=38936&cid=2480caeb228625bf,Continue,1225337642197125,2008-10-30 03:34:02
+83,https://account.live.com/ManageLinks.aspx?mkt=en%2Dus&noteid=Note%2ELinked&notelevel=1&notesec=0&wa=wsignin1.0,ManageLinks.aspx,1225337642197125,2008-10-30 03:34:02
+85,https://account.live.com/images/blank.htm?1225337640505,blank.htm,1225337642197125,2008-10-30 03:34:02
+88,http://bl135w.blu135.mail.live.com/mail/TodayLight.aspx?rru=inbox&n=1706246487,TodayLight.aspx,1225337643322125,2008-10-30 03:34:03
+89,http://bl135w.blu135.mail.live.com/mail/InboxLight.aspx?n=308225943,Windows Live Hotmail,1225337643962750,2008-10-30 03:34:03
+86,http://g.live.com/9uxp9en-us/hdr_nav2,hdr_nav2,1225337647353375,2008-10-30 03:34:07
+90,http://bl135w.blu135.mail.live.com/mail/Microsoft.Live.Mail.HistoryFrame.html#mid//mad//fid/00000000-0000-0000-0000-000000000001/sBy/Date/sAsc/false/pDir/FirstPage/pSkip/0/aMid/00000000-0000-0000-0000-000000000000/aDate//pCur/1/pMid/0/isSrch/false/srchKw//readMsgMode/false,Microsoft.Live.Mail.HistoryFrame.html,1225337647353375,2008-10-30 03:34:07
+91,http://bl135w.blu135.mail.live.com/mail/EditMessageLight.aspx?ReadMessageId=42ece0c3-2253-4d66-a4cd-cbcd47ec98e0&FolderID=00000000-0000-0000-0000-000000000001&CP=-1&n=838590567&Action=ReplyAll&AllowUnsafe=True,Windows Live Hotmail,1225337651275250,2008-10-30 03:34:11
+92,http://view.atdmt.com/APM/iview/msnnkdrv0010001356apm/direct;wi.728;hi.90/01?click=,728x90_US_Soldier,1225337655009625,2008-10-30 03:34:15
+93,"http://ad.doubleclick.net/adi/N5304.advertising.com/B3213310;sz=728x90;click=http://servedby.advertising.com/click/site=0000736848/mnum=0000628668/cstr=35635495=_49092b33,2544181936,736848%5E628668%5E246%5E0,1_/xsxdata=$xsxdata/bnum=35635495/optn=64?trg=;ord=2544181936?",Click here to find out more!,1225337655009625,2008-10-30 03:34:15
+94,http://bl135w.blu135.mail.live.com/mail/SendMessageLight.aspx?_ec=1&n=480832531,SendMessageLight.aspx,1225337659040874,2008-10-30 03:34:19
+95,http://view.atdmt.com/iview/msnnkhac001300x250Xwlmus20000185msn/direct;wi.300;hi.250/01,,1225337659040875,2008-10-30 03:34:19
+96,http://ad.doubleclick.net/adi/N4359.MSN/B2632398.2;sz=728x90;ord=856754710?,Click here to find out more!,1225337659040875,2008-10-30 03:34:19
+98,https://login.live.com/login.srf?wa=wsignin1.0&rpsnv=10&ct=1225337656&rver=4.5.2130.0&wp=MBI&wreply=http:%2F%2Fbl135w.blu135.mail.live.com%2Fmail%2Fmail.aspx%3Frru%3Dinbox&id=64855&cid=bd63a1b40529e6f5&lc=1033,,1225337664806500,2008-10-30 03:34:24
+100,http://bl126w.blu126.mail.live.com/mail/mail.aspx?rru=inbox&wa=wsignin1.0,mail.aspx,1225337665603375,2008-10-30 03:34:25
+97,http://login.live.com/login.srf?wa=wsignin1.0&rpsnv=10&ct=1225337656&rver=4.5.2130.0&wp=MBI&wreply=http:%2F%2Fbl135w.blu135.mail.live.com%2Fmail%2Fmail.aspx%3Frru%3Dinbox&lc=1033&id=64855&cid=bd63a1b40529e6f5,login.srf,1225337668181500,2008-10-30 03:34:28
+101,http://bl126w.blu126.mail.live.com/mail/InboxLight.aspx?n=433243010,Windows Live Hotmail,1225337668978375,2008-10-30 03:34:28
+99,http://bl135w.blu135.mail.live.com/mail/mail.aspx?rru=inbox&wa=wsignin1.0,mail.aspx,1225337672369000,2008-10-30 03:34:32
+102,http://bl126w.blu126.mail.live.com/mail/Microsoft.Live.Mail.HistoryFrame.html#mid//mad//fid/00000000-0000-0000-0000-000000000001/sBy/Date/sAsc/false/pDir/FirstPage/pSkip/0/aMid/00000000-0000-0000-0000-000000000000/aDate//pCur/1/pMid/0/isSrch/false/srchKw//readMsgMode/false,Microsoft.Live.Mail.HistoryFrame.html,1225337672369000,2008-10-30 03:34:32
+103,http://view.atdmt.com/APM/iview/msnnkdrv0010001356apm/direct;wi.728;hi.90/01?click=,728x90_US_Soldier,1225337672369000,2008-10-30 03:34:32
+105,http://bl126w.blu126.mail.live.com/mail/browsersupport.aspx?targetUrl=%2fmail%2fEditMessageLight.aspx%3fReadMessageId%3df2b3b5fb-d1e0-4ef2-ac64-2dab6e908f31%26FolderID%3d00000000-0000-0000-0000-000000000001%26CP%3d-1%26n%3d1329684021%26Action%3dReplyAll%26AllowUnsafe%3dTrue,Windows Live Hotmail,1225337674056500,2008-10-30 03:34:34
+104,http://bl126w.blu126.mail.live.com/mail/EditMessageLight.aspx?ReadMessageId=f2b3b5fb-d1e0-4ef2-ac64-2dab6e908f31&FolderID=00000000-0000-0000-0000-000000000001&CP=-1&n=1329684021&Action=ReplyAll&AllowUnsafe=True,Windows Live Hotmail,1225337677869000,2008-10-30 03:34:37
+106,http://bl126w.blu126.mail.live.com/mail/EditMessageLight.aspx?ReadMessageId=f2b3b5fb-d1e0-4ef2-ac64-2dab6e908f31&FolderID=00000000-0000-0000-0000-000000000001&CP=-1&n=1329684021&Action=ReplyAll&AllowUnsafe=True,Windows Live Hotmail,1225337683947125,2008-10-30 03:34:43
+107,http://view.atdmt.com/M0N/iview/118578312/direct;wi.728;hi.90/01/1477001871?click=,2008q4_m320_pickup_AAL_728x90,1225337683947125,2008-10-30 03:34:43

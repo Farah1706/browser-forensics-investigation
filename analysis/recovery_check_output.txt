@@ -1,0 +1,19 @@
+CSCS403 Q2(B) — READ-ONLY SQLITE DELETED-CONTENT SCREEN
+Examination UTC: 2026-11-09 05:33:39 UTC
+Database filename: 6025-places.sqlite
+File size: 196,608 bytes
+SHA-256 before examination: dd25caf6c6d2665eb41985a7c05615ddd818261fca288cd8a6d62b54f97cba6d
+SHA-256 after examination:  dd25caf6c6d2665eb41985a7c05615ddd818261fca288cd8a6d62b54f97cba6d (match)
+SQLite page size: 4,096 bytes
+Physical pages: 48
+Freelist pages declared by SQLite header: 0
+Freelist pages accessible via trunk/leaf pointers: 0
+B-tree pages examined for slack/freeblocks: 48
+URL-like byte signatures in Freelist pages: 0
+URL-like byte signatures in B-tree unallocated regions: 0
+URL-like byte signatures in B-tree freeblocks: 0
+INTERPRETATION:
+This method searches unused SQLite page regions for URL-like byte signatures.
+No matching signatures does NOT prove deleted history never existed.
+Any candidate marker is NOT a verified deleted visit, upload, or deliberate deletion.
+The original E01 image and this extracted database were not altered by the scanner.
